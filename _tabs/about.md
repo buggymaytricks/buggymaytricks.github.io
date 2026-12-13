@@ -8,13 +8,15 @@ sitemap:
   changefreq: monthly
 ---
 
-**Application Security** · **Web & API Security** · **Offensive Security**
+> **Application Security** · **Web & API Security** · **Offensive Security**
 
 ---
 
 ## Who I Am
 
 I'm an offensive security enthusiast focused on **web application and API security**, **vulnerability discovery**, **exploitation**, and **adversarial testing**. I hold **HTB CWES** and **HTB CJCA**, with hands-on experience across **security internships**, **CTFs**, **labs**, and **security research projects**.
+
+I learn by building, testing, documenting, and revisiting the fundamentals. This site is the public notebook for that work: practical writeups, project notes, and lessons from labs and competitions.
 
 My core focus areas include **web application security**, **API security**, **OWASP Top 10 risks**, **authentication and authorization**, **access control**, **injection**, **XSS**, **SSRF**, **file uploads**, and **business logic flaws**.
 
@@ -60,6 +62,12 @@ My core focus areas include **web application security**, **API security**, **OW
 
 **Specializations:** Web Application Testing, Network Penetration Testing, Active Directory Attacks, Privilege Escalation, Post-Exploitation
 
+## Competition Highlights
+
+- **Hackfinity 2.0 CTF** — Rank 229 of 4,309 teams
+- **Rise Get Set Hack CTF** — Rank 85 of 22,000+ participants
+- Regular participant in NahamCon, DamnCon, and similar events
+
 ---
 
 ## What You'll Find Here
@@ -81,6 +89,7 @@ No fluff, just practical content from someone actively learning and breaking thi
 - [Twitter/X](https://twitter.com/buggymaytricks)
 - [LinkedIn](https://linkedin.com/in/buggymaytricks)
 - [Email](mailto:buggymaytricks@proton.me)
+- [View my resume]({{ '/Public-Resume.pdf' | relative_url }})
 
 ---
 

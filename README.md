@@ -1,26 +1,20 @@
 # buGGy's Portfolio & Blog
 
-A cybersecurity portfolio and blog featuring a modern glassmorphism UI design with an orange/amber theme.
+A cybersecurity blog and portfolio built with the Jekyll Chirpy theme.
 
 **Live Site:** [buggymaytricks.me](https://buggymaytricks.me)
 
 ## Features
 
-- **Glassmorphism Design** - Modern frosted glass aesthetic with backdrop blur effects
-- **Single Page Application** - Smooth navigation without page reloads
-- **Dynamic Content** - GitHub API integration for real-time project display
-- **Cybersecurity Quotes** - Rotating collection of 60+ security-themed quotes
-- **Resume Modal** - Built-in PDF resume viewer
-- **Responsive Layout** - Optimized for desktop viewing
-- **Jekyll Blog** - Integrated blog with Chirpy theme for writeups and tutorials
-- **SEO Optimized** - Meta tags, Open Graph, Twitter Cards, and JSON-LD structured data
+- **Chirpy theme** - Native responsive layout, search, dark mode, archives, tags, and categories
+- **Integrated portfolio content** - About, credentials, projects, contact, and resume live as native Chirpy pages
+- **Jekyll blog** - Writeups and tutorials use the same seamless navigation and typography
+- **SEO support** - Chirpy's built-in metadata, feeds, sitemap, and social previews
 
 ## Design
 
-- **Theme:** Orange/Amber (`#ff6b35`, `#f7931e`, `#ffa500`)
-- **Style:** Glassmorphism with animated gradient background
-- **Typography:** Inter font family via Google Fonts
-- **Animations:** Floating cards, smooth transitions, typing effects
+- **Theme:** Chirpy in dark mode
+- **Style:** Consistent, content-first technical blog and portfolio
 
 ## Quick Start
 
@@ -47,10 +41,10 @@ Visit `http://localhost:4000` to view the site.
 ## Project Structure
 
 ```
-├── index.html          # Main portfolio page (self-contained CSS/JS)
+├── index.html          # Chirpy-styled portfolio homepage
 ├── _config.yml         # Jekyll configuration
 ├── _posts/             # Blog posts (markdown)
-├── _tabs/              # Navigation pages (About, Archives, etc.)
+├── _tabs/              # Native Chirpy navigation pages
 ├── _data/              # Site data files
 ├── assets/
 │   ├── img/favicons/   # Site favicons
@@ -61,11 +55,8 @@ Visit `http://localhost:4000` to view the site.
 ## Customization
 
 ### Personal Info
-Edit `index.html` to update:
-- Name and title in the hero section
-- About me content
-- Social links and contact info
-- Skills and certifications
+Edit `_config.yml` and the Markdown files in `_tabs/` to update your profile,
+credentials, project links, and contact details.
 
 ### Blog Posts
 Add markdown files to `_posts/` following the naming convention:
@@ -78,6 +69,12 @@ Update `_config.yml` for:
 - Site title and description
 - Social media handles
 - SEO settings
+
+## Legacy backup
+
+The former custom single-page portfolio is preserved at
+`backup/legacy-custom-site/index.html`. The `backup/` directory is excluded from
+the published Jekyll site.
 
 ## About Me
 

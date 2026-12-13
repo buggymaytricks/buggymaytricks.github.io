@@ -42,7 +42,6 @@ social:
     # The first element serves as the copyright owner's link
     - https://buggymaytricks.me
     - https://github.com/buggymaytricks # change to your GitHub homepage
-    - https://buggymaytricks.me/blog
     - https://linkedin.com/in/buggymaytricks
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
@@ -190,6 +189,7 @@ include:
   - _posts/attachments
 
 exclude:
+  - backup
   - "*.gem"
   - "*.gemspec"
   - docs
