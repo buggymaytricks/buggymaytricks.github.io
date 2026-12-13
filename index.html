@@ -10,21 +10,40 @@ permalink: /
       <p class="oh-kicker"><span></span> Offensive security practitioner</p>
       <h1>Think like an attacker.<br><em>Keep learning.</em></h1>
       <p>Hands-on offensive security across web, networks, Active Directory, labs, CTFs, and research.</p>
-      <div class="oh-actions"><a class="oh-primary" href="{{ '/blog/' | relative_url }}">Read field notes <b>→</b></a><a class="oh-secondary" href="{{ '/Public-Resume.pdf' | relative_url }}">View résumé <b>↗</b></a></div>
+      <div class="oh-actions"><a class="oh-primary" href="{{ '/blog/' | relative_url }}">Read field notes <i class="fas fa-arrow-right" aria-hidden="true"></i></a><a class="oh-secondary" href="{{ '/Public-Resume.pdf' | relative_url }}">View résumé <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
       <div class="oh-links"><a href="https://github.com/buggymaytricks" target="_blank" rel="noopener">GitHub</a><i></i><a href="https://linkedin.com/in/buggymaytricks" target="_blank" rel="noopener">LinkedIn</a><i></i><a href="mailto:buggymaytricks@proton.me">Email</a></div>
     </div>
     <div class="oh-portrait" aria-hidden="true"><img src="{{ '/assets/img/profile-avatar.jpg' | relative_url }}" alt=""></div>
   </section>
 
-  <section class="oh-section oh-reveal"><div class="oh-heading"><p>01 / Practice</p><h2>Offensive security<br><em>in practice.</em></h2></div><div class="oh-cards"><article class="oh-card oh-card-hot"><span>01</span><h3>Web &amp; Applications</h3><p>Application testing and exploitation.</p></article><article class="oh-card"><span>02</span><h3>Networks &amp; Infrastructure</h3><p>Recon, enumeration, and attack paths.</p></article><article class="oh-card"><span>03</span><h3>Active Directory</h3><p>Domain enumeration and movement.</p></article></div></section>
+  <section class="oh-section oh-reveal">
+    <div class="oh-heading"><p>01 / Practice</p><h2>Offensive security<br><em>in practice.</em></h2></div>
+    <div class="oh-cards">
+      <article class="oh-card oh-card-hot">
+        <span>01</span>
+        <h3>Web &amp; Applications</h3>
+        <p>Assess authentication, authorization, input handling, and business logic across web applications and APIs.</p>
+      </article>
+      <article class="oh-card">
+        <span>02</span>
+        <h3>Networks &amp; Infrastructure</h3>
+        <p>Map exposed services, enumerate infrastructure, and trace practical paths through network environments.</p>
+      </article>
+      <article class="oh-card">
+        <span>03</span>
+        <h3>Active Directory</h3>
+        <p>Explore domain environments, identity relationships, privilege paths, and security gaps in Active Directory.</p>
+      </article>
+    </div>
+  </section>
 
-  <section class="oh-section oh-reveal"><div class="oh-heading oh-heading-row"><div><p>02 / Credentials</p><h2>Earned in<br><em>the lab.</em></h2></div><a href="https://www.credly.com/users/pranav-more.558f12df" target="_blank" rel="noopener">Verified badges ↗</a></div><div class="oh-cert-grid">{% assign certificates = site.static_files | where_exp: "file", "file.path contains '/assets/img/certificates/'" | sort: 'basename' | reverse %}{% for certificate in certificates %}{% assign extension = certificate.extname | downcase %}{% if extension == '.png' or extension == '.jpg' or extension == '.jpeg' %}<a href="{{ certificate.path | relative_url }}" target="_blank" rel="noopener"><img src="{{ certificate.path | relative_url }}" alt="{{ certificate.basename | replace: '-', ' ' }} certificate"></a>{% endif %}{% endfor %}</div></section>
+  <section class="oh-section oh-reveal"><div class="oh-heading oh-heading-row"><div><p>02 / Credentials</p><h2>Earned in<br><em>the lab.</em></h2></div><a href="https://www.credly.com/users/pranav-more.558f12df" target="_blank" rel="noopener">Verified badges <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div><div class="oh-cert-grid">{% assign certificates = site.static_files | where_exp: "file", "file.path contains '/assets/img/certificates/'" | sort: 'basename' | reverse %}{% for certificate in certificates %}{% assign extension = certificate.extname | downcase %}{% if extension == '.png' or extension == '.jpg' or extension == '.jpeg' %}<a href="{{ certificate.path | relative_url }}" target="_blank" rel="noopener"><img src="{{ certificate.path | relative_url }}" alt="{{ certificate.basename | replace: '-', ' ' }} certificate"></a>{% endif %}{% endfor %}</div></section>
 
   <section class="oh-section oh-tools oh-reveal"><div class="oh-heading"><p>03 / Toolkit</p><h2>Build. Break.<br><em>Repeat.</em></h2></div><p>Burp Suite · Nmap · BloodHound · Impacket · Metasploit · Wireshark · Python · Bash</p></section>
 
-  <section class="oh-work oh-reveal"><div><p>04 / Work</p><h2>Experiments,<br>writeups, and tools.</h2></div><div><a class="oh-primary" href="https://github.com/buggymaytricks?tab=repositories" target="_blank" rel="noopener">GitHub <b>↗</b></a><a href="{{ '/blog/' | relative_url }}">Blog →</a></div></section>
+  <section class="oh-work oh-reveal"><div><p>04 / Work</p><h2>Experiments,<br>writeups, and tools.</h2></div><div><a class="oh-primary" href="https://github.com/buggymaytricks?tab=repositories" target="_blank" rel="noopener">GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="{{ '/blog/' | relative_url }}">Blog <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div></section>
 
-  <section class="oh-contact oh-reveal"><p>05 / Get in touch</p><h2>Got something<br>worth <em>breaking?</em></h2><a href="mailto:buggymaytricks@proton.me">buggymaytricks@proton.me ↗</a></section>
+  <section class="oh-contact oh-reveal"><p>05 / Get in touch</p><h2>Got something<br>worth <em>breaking?</em></h2><a href="mailto:buggymaytricks@proton.me">buggymaytricks@proton.me <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></section>
 </div>
 
 <script>

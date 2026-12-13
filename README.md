@@ -109,4 +109,4 @@ This project is open source under the [MIT License](LICENSE).
 
 ---
 
-⭐ **If you find this helpful, consider giving it a star!**
+**If you find this helpful, consider giving it a star!**
