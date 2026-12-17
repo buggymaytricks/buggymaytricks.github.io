@@ -1,36 +1,64 @@
-
 from collections import deque
 
 grid = [
-    [0,0,0,0,0],
-    [0,1,1,1,0],
-    [0,0,0,1,0],
-    [1,1,0,0,0],
-    [0,0,0,1,0]
+    [0, 0, 0, 0, 0],
+    [0, 1, 1, 1, 0],
+    [0, 0, 0, 1, 0],
+    [1, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0]
 ]
 
-start = (0,0)
-goal = (4,4)
+start = (0, 0)
+goal = (3, 3)
 
-queue = deque([(start, [start])])
-visited = {start}
+visited = set()
+# print(type(visited))
 
-while queue:
-    (r,c), path = queue.popleft()
+queue = deque()
+queue.append(((0,0), [(0,0)]))
+visited.add((0,0))
 
-    if (r,c) == goal:
-        print("Shortest path:", path)
+
+def validate(current):
+    r, c = current
+    if r<0 or r>4 or c<0 or c>4:
+        return False
+    elif grid[r][c] == 1:
+        return False
+    elif current in visited:
+        return False
+    else:
+        return True
+
+def generate(current):
+    r,c = current
+    expression = ((-1,0), (+1,0), (0,-1), (0,+1))
+    neighbours = []
+    for i in expression:
+        nr, nc = i
+        new_neighbour = (r+nr,c+nc)
+        validated = validate(new_neighbour)
+        if validated:
+            neighbours.append(new_neighbour)
+            visited.add(new_neighbour)
+
+    return neighbours
+
+while 1:
+    if not queue:
         break
 
-    for dr,dc in [(-1,0),(1,0),(0,-1),(0,1)]:
-        nr, nc = r+dr, c+dc
-        pos = (nr,nc)
+    current, path = queue.popleft()
+    r, c = current
 
-        if (0 <= nr < 5 and 0 <= nc < 5
-            and grid[nr][nc] == 0 and pos not in visited):
+    if current == goal:
+        print("Reached!")
+        print("Shortest Path:", path)
+        print("Path Length:", len(path) - 1)
+        break
 
-            visited.add(pos)
-            queue.append((pos, path + [pos]))
-
-else:
-    print("No path found")
+    else:
+        neighbours = generate(current)
+        for i in neighbours:
+            new_path = path + [i]
+            queue.append((i, new_path))

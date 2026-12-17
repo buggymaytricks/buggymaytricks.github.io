@@ -1,39 +1,49 @@
+room = {"A":"Dirty", "B":"Dirty"}
 
-room = {"A": "Dirty", "B": "Dirty"}
 location = "A"
 movements = 0
 
+def check():
+    cr = 0
+    for value in room.values():
+        if value == 'Clean':
+            cr += 1
+
+    print(f"Number of cleaned rooms : {cr}")
+    return cr
+
 def act(location, action):
+    print(f"Location: {location} | Status: {room[location]} | Action: {action}")
     global movements
+    if action=='Suck':
+        room[location]='Clean'
 
-    print(location, action)
-
-    if action == "Suck":
-        room[location] = "Clean"
-    elif action == "Move Right":
-        location = "B"
+    elif action=='Move Right':
+        location = 'B'
         movements += 1
+
     else:
-        location = "A"
+        location = 'A'
         movements += 1
 
+    print(room)
     return location
 
-def vacuum(location):
-    if all(v == "Clean" for v in room.values()):
-        return
 
-    if room[location] == "Dirty":
-        action = "Suck"
-    elif location == "A":
-        action = "Move Right"
+def vaccum(location):
+    if check()==2:
+        return
+    if room[location]=='Dirty':
+        action = 'Suck'
+
+    elif location=='A':
+        action = 'Move Right'
+
     else:
-        action = "Move Left"
+        action = 'Move Left'
 
     location = act(location, action)
-    vacuum(location)
+    vaccum(location)
 
-vacuum(location)
-
-print("Rooms cleaned:", list(room.values()).count("Clean"))
-print("Movements:", movements)
+vaccum(location)
+print(f"In total it took {movements} movements to clean both the rooms")

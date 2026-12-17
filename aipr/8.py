@@ -1,25 +1,27 @@
-
 chat = {
-    "hello": "Hello! How can I help you?",
-    "how are you": "I'm fine. How are you?",
-    "bye": "Goodbye!"
+    "hello":"Hello!, How can I help you today?",
+    "how are you?":"I'm Fine, How are you?",
+    "bye":"Goodbye!"
 }
 
-def parse_input(text):
-    if "hello" in text:
+
+def input_parse(input):
+    if "hello" in input:
         return "hello"
-    elif "how are you" in text:
-        return "how are you"
-    elif "bye" in text:
+    elif "how are you" in input:
+        return "how are you?"
+    elif "bye" in input:
         return "bye"
 
 while True:
-    user = input("You: ").lower().strip()
-    key = parse_input(user)
-
-    if key in chat:
-        print("Bot:", chat[key])
-        if key == "bye":
+    user_input = input("Enter : ").lower().strip()
+    parse = input_parse(user_input)
+    try:
+        print(chat[parse])
+        if parse == 'bye':
             break
-    else:
-        print("Bot: Sorry, I don't understand that.")
+        else:
+            continue
+
+    except KeyError:
+        print("Sorry, I don't understand that.")
